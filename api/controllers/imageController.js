@@ -1,5 +1,6 @@
 // api/controllers/imageController.js
 
+import { containerClient } from '../../config/azureStorage.js';
 import path from 'path';
 import crypto from 'crypto';
 import archiver from 'archiver';
@@ -52,7 +53,7 @@ export const downloadImages = (req, res, images) => {
 };
 
 // Controlador para crear una nueva imagen
-export const createImage = (req, res, images) => {
+export const createImage = async (req, res, images) => {
   if (!req.file) {
     return res.status(400).json({ error: 'No se ha subido ninguna imagen.' });
   }
@@ -65,52 +66,42 @@ export const createImage = (req, res, images) => {
   const hashSum = crypto.createHash('sha256');
   hashSum.update(fileBuffer);
   const fileHash = hashSum.digest('hex');
-  const newFilename = fileHash + fileExtension; // Nombre del archivo con hash y extensión
-  const newImageUrl = `/assets/${fileHash}${fileExtension}`; // URL pública de la imagen
-  const filePath = path.join(__dirname, '..', '..', 'assets', fileHash + fileExtension);  // Ruta completa en el servidor
-  console.log('URL de la nueva imagen newImageUrl:', newImageUrl);
-  console.log('Ruta completa del archivo en el servidor filePath:', filePath);
 
+  // 1. Definimos el nombre del blob (archivo) en Azure (usando el mismo hash)
+  const blobName = fileHash + fileExtension;
 
-  // Verificamos si el archivo ya existe en el disco
-  if (fs.existsSync(filePath)) {
-    console.log('El archivo ya existe en el disco.');
+  // 2. Obtenemos el cliente del blob. Azure prepara todo para subir el archivo.
+  const blockBlobClient = containerClient.getBlockBlobClient(blobName);
+
+  // 3. Subimos el archivo a Azure Storage (usando el buffer del archivo)
+  await blockBlobClient.uploadData(fileBuffer, {
+    blobHTTPHeaders: { blobContentType: req.file.mimetype } // Establece el tipo MIME correcto
+  });
+
+  const newImageUrl = blockBlobClient.url; // URL pública de la imagen en Azure Storage
+
+  console.log(`✅ Imagen subida a Azure Storage: ${blobName} en el contenedor ${containerClient.containerName}`);
+
+    // Verificamos si la imagen ya existe en el JSON
     const existingImage = images.find(img => img.imageUrl === newImageUrl);
     if (existingImage) {
+      console.log('La imagen ya existe en Azure y esta registrada en el JSON.');
       return res.status(200).json(existingImage);
     } else {
+      console.log('El archivo es nuevo. Se registrará en el JSON.');
       const newImage = {
         id: images.length > 0 ? Math.max(...images.map(img => img.id)) + 1 : 1,
-        title: req.body.title,
-        description: req.body.description,
+        title: req.body.title || 'Sin título',
+        description: req.body.description || 'Sin descripción',
         imageUrl: newImageUrl,
-        filename: newFilename
+        filename:  
       };
 
       images.push(newImage);
       // Actualizamos el archivo de datos
       fs.writeFileSync(imageDatosPath, JSON.stringify(images, null, 2), 'utf-8');
-      return res.status(200).json(newImage);
+      return res.status(201).json(newImage);
     }
-  }
-
-  // Si el archivo es nuevo, lo guarda y añade sus datos.
-  console.log('El archivo es nuevo. Se guardará en el disco.');
-  fs.writeFileSync(filePath, fileBuffer);
-
-  const newImage = {
-    id: images.length > 0 ? Math.max(...images.map(img => img.id)) + 1 : 1,
-    title: req.body.title,
-    description: req.body.description,
-    imageUrl: newImageUrl,
-    filename: newFilename
-  };
-
-  images.push(newImage);
-  // Actualizamos el archivo de datos
-  fs.writeFileSync(imageDatosPath, JSON.stringify(images, null, 2), 'utf-8');
-
-  res.status(201).json(newImage);
 };
 
 // Controlador para obtener todas las imágenes

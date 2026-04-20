@@ -1,58 +1,58 @@
 [
   {
-    "id": 1,
+    "id": 9,
     "title": "Arrecifes de Veracruz",
     "description": "Un sistema de arrecifes de coral con una gran diversidad de vida marina.",
-    "imageUrl": "/assets/acroporas_coral_manuel_victoria.jpg",
-    "filename": "acroporas_coral_manuel_victoria.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/aaf79e3bd8b2afbdf85880f585d96310d63531836a256799f390fa1c3afa491f.jpg",
+    "filename": "aaf79e3bd8b2afbdf85880f585d96310d63531836a256799f390fa1c3afa491f.jpg"
   },
   {
-    "id": 2,
+    "id": 10,
     "title": "Barranca del Cobre (Chihuahua)",
-    "description": "Un impresionante cañon, mas grande y profundo que el Gran cañon de Arizona.",
-    "imageUrl": "/assets/Barranca_de_cobre_chihuahua.jpg",
-    "filename": "Barranca_de_cobre_chihuahua.jpg"
+    "description": "Un impresionante cañón, más grande y profundo que el Gran cañón de Arizona.",
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/a3192427b969e5dea83d546c0e198c14ec9ad6b9b05ddce7ac00efdb94801b08.jpg",
+    "filename": "a3192427b969e5dea83d546c0e198c14ec9ad6b9b05ddce7ac00efdb94801b08.jpg"
   },
   {
-    "id": 3,
+    "id": 11,
     "title": "Cañon del Sumidero (Chiapas)",
     "description": "Un cañón con imponentes paredes rocosas y el río Grijalva, donde se puede realizar un paseo en lancha.",
-    "imageUrl": "/assets/Cañon_del_sumidero.jpg",
-    "filename": "Cañon_del_sumidero.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/da74388f50b60f245a10f8258e0238a76416608b6096bc563eec4bc3a16fa558.jpg",
+    "filename": "da74388f50b60f245a10f8258e0238a76416608b6096bc563eec4bc3a16fa558.jpg"
   },
   {
-    "id": 4,
+    "id": 12,
     "title": "Islas Marietas (Nayarit)",
     "description": "Un archipiélago con playas de arena blanca, arrecifes de coral y una gran variedad de vida marina.",
-    "imageUrl": "/assets/Islas_marietas.jpg",
-    "filename": "Islas_marietas.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/1106da4fb22e39517d313ff169e266c287835d107bf71f1dd6cc01e2afddf10b.jpg",
+    "filename": "1106da4fb22e39517d313ff169e266c287835d107bf71f1dd6cc01e2afddf10b.jpg"
   },
   {
-    "id": 5,
+    "id": 13,
     "title": "Museo subacuático de Arte (MUSA) (Cancún)",
     "description": "Un museo único que exhibe esculturas sumergidas en el océano.",
-    "imageUrl": "/assets/Museo_subacuatico_de_arte.jpg",
-    "filename": "Museo_subacuatico_de_arte.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/646b952ef3aaea98b18c40e739b013d5007dad1de7a7592aabb951ba04a753f6.jpg",
+    "filename": "646b952ef3aaea98b18c40e739b013d5007dad1de7a7592aabb951ba04a753f6.jpg"
   },
   {
-    "id": 6,
+    "id": 14,
     "title": "Reserva de la Biósfera Mariposa Monarca (Michoacán)",
     "description": "Un lugar de refugio para la mariposa monarca, con una migración impresionante cada año.",
-    "imageUrl": "/assets/Reserva_de_la_biosfera_mariposa_monarca.jpg",
-    "filename": "Reserva_de_la_biosfera_mariposa_monarca.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/5d5cb943071b5fb04947d6ec002abd680f185bf9dbb6f42b1343c9af61d57903.jpg",
+    "filename": "5d5cb943071b5fb04947d6ec002abd680f185bf9dbb6f42b1343c9af61d57903.jpg"
   },
   {
-    "id": 7,
+    "id": 15,
     "title": "Volcán Popocatépetl (Puebla)",
     "description": "Un volcán activo con una impresionante vista y una rica historia cultural.",
-    "imageUrl": "/assets/Volcan_popocatepetl.jpg",
-    "filename": "Volcan_popocatepetl.jpg"
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/9765e90d262aa69e991ee5105df8ad4faf5b486970a45cfc3ba64f92b45ded68.jpg",
+    "filename": "9765e90d262aa69e991ee5105df8ad4faf5b486970a45cfc3ba64f92b45ded68.jpg"
   },
   {
-    "id": 8,
+    "id": 16,
     "title": "Presa Zimapan (Queretaro)",
     "description": "Esta gran presa divide dos estados, Querétaro e Hidalgo. Aquí confluyen tres ríos: tula, San Juan y Moctezuma.",
-    "imageUrl": "/assets/5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg",
+    "imageUrl": "https://almecengeneralslv01.blob.core.windows.net/imagenes-galeria-naturaleza/5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg",
     "filename": "5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg"
   }
 ]
