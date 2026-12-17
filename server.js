@@ -1,3 +1,5 @@
+import 'dotenv/config'; // Esto permite que el servidor lea el archivo .env
+import { createClient } from '@supabase/supabase-js';
 import express from 'express';
 import path from 'path';
 import { setImagesRoutes } from './api/routes/imageRoutes.js';

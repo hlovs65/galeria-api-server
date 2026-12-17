@@ -1,58 +1,58 @@
 [
   {
-    "id": 1,
+    "id": 1778215953512,
     "title": "Arrecifes de Veracruz",
     "description": "Un sistema de arrecifes de coral con una gran diversidad de vida marina.",
-    "imageUrl": "/assets/acroporas_coral_manuel_victoria.jpg",
-    "filename": "acroporas_coral_manuel_victoria.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1778215953084-acroporas_coral_manuel_victoria.jpg",
+    "filename": "1778215953084-acroporas_coral_manuel_victoria.jpg"
   },
   {
-    "id": 2,
+    "id": 1778216122148,
     "title": "Barranca del Cobre (Chihuahua)",
-    "description": "Un impresionante cañon, mas grande y profundo que el Gran cañon de Arizona.",
-    "imageUrl": "/assets/Barranca_de_cobre_chihuahua.jpg",
-    "filename": "Barranca_de_cobre_chihuahua.jpg"
+    "description": "Un impresionante canon, mas grande y profundo que el Gran canon de Arizona.",
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1778216121639-Barranca_de_cobre_chihuahua.jpg",
+    "filename": "1778216121639-Barranca_de_cobre_chihuahua.jpg"
   },
   {
-    "id": 3,
-    "title": "Cañon del Sumidero (Chiapas)",
-    "description": "Un cañón con imponentes paredes rocosas y el río Grijalva, donde se puede realizar un paseo en lancha.",
-    "imageUrl": "/assets/Cañon_del_sumidero.jpg",
-    "filename": "Cañon_del_sumidero.jpg"
+    "id": 1778220303861,
+    "title": "Canon del Sumidero (Chiapas)",
+    "description": "Un canon con imponentes paredes rocosas y el río Grijalva, donde se puede realizar un paseo en lancha.",
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1778220303182-Canon_del_sumidero.jpg",
+    "filename": "1778220303182-Canon_del_sumidero.jpg"
   },
   {
-    "id": 4,
+    "id": 1778221082860,
     "title": "Islas Marietas (Nayarit)",
     "description": "Un archipiélago con playas de arena blanca, arrecifes de coral y una gran variedad de vida marina.",
-    "imageUrl": "/assets/Islas_marietas.jpg",
-    "filename": "Islas_marietas.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1778221082305-Islas_marietas.jpg",
+    "filename": "1778221082305-Islas_marietas.jpg"
   },
   {
-    "id": 5,
+    "id": 1779251277856,
     "title": "Museo subacuático de Arte (MUSA) (Cancún)",
     "description": "Un museo único que exhibe esculturas sumergidas en el océano.",
-    "imageUrl": "/assets/Museo_subacuatico_de_arte.jpg",
-    "filename": "Museo_subacuatico_de_arte.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1779251277440-Museo_subacuatico_de_arte.jpg",
+    "filename": "1779251277440-Museo_subacuatico_de_arte.jpg"
   },
   {
-    "id": 6,
-    "title": "Reserva de la Biósfera Mariposa Monarca (Michoacán)",
+    "id": 1779251592200,
+    "title": "Reserva de la Biósfera Mariposa Monarca (Michoacán).",
     "description": "Un lugar de refugio para la mariposa monarca, con una migración impresionante cada año.",
-    "imageUrl": "/assets/Reserva_de_la_biosfera_mariposa_monarca.jpg",
-    "filename": "Reserva_de_la_biosfera_mariposa_monarca.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1779251591378-Reserva_de_la_biosfera_mariposa_monarca.jpg",
+    "filename": "1779251591378-Reserva_de_la_biosfera_mariposa_monarca.jpg"
   },
   {
-    "id": 7,
+    "id": 1779517560604,
     "title": "Volcán Popocatépetl (Puebla)",
     "description": "Un volcán activo con una impresionante vista y una rica historia cultural.",
-    "imageUrl": "/assets/Volcan_popocatepetl.jpg",
-    "filename": "Volcan_popocatepetl.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1779517559219-Volcan_popocatepetl.jpg",
+    "filename": "1779517559219-Volcan_popocatepetl.jpg"
   },
   {
-    "id": 8,
+    "id": 1779943522864,
     "title": "Presa Zimapan (Queretaro)",
     "description": "Esta gran presa divide dos estados, Querétaro e Hidalgo. Aquí confluyen tres ríos: tula, San Juan y Moctezuma.",
-    "imageUrl": "/assets/5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg",
-    "filename": "5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg"
+    "imageUrl": "https://zqqdbnnhrhmgcqwplckc.supabase.co/storage/v1/object/public/NovaGrid/1779943522009-5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg",
+    "filename": "1779943522009-5274b8bed6be491b49840137b1d153897ceac3c8a378f76327e20dbda98c077f.jpg"
   }
 ]
